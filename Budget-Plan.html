@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Budget Plan">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<title>Budget Plan</title>
+<style>
+:root{
+  /* Maya-inspired: light bg, vibrant green, black + white cards, mint accents */
+  --bg:#F3F4F2; --surface:#FFFFFF; --surface2:#F0F3F0;
+  --line:#E9ECE9; --line2:#DCE1DC;
+  --green:#4BA66E; --green-dp:#3A8A55; --green-lt:#DCEBE1; --green-ink:#2F7A4E;
+  --black:#0B0F0C; --black2:#171C18;
+  --red:#E5484D;
+  --ink:#0F1712; --mute:#6C7872;
+  --good:#2F7A4E; --bad:#E5484D;
+  --navy:#2F7A4E; --navy-dp:#0B0F0C; --navy-lt:#4BA66E;   /* remap legacy accents -> muted green */
+  --amber:#2F7A4E; --ice:#2F7A4E;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --mono:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,"Segoe UI",Roboto,sans-serif;
+  --tabh:64px; --rC:24px; --rM:18px; --rS:12px;
+  --sh:0 1px 2px rgba(16,24,20,.04), 0 10px 24px rgba(16,24,20,.05);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--sans)}
+body{
+  background:
+    radial-gradient(1000px 480px at 85% -12%, rgba(75,166,110,.05), transparent 60%),
+    var(--bg);
+  min-height:100vh;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;
+}
+.app{max-width:520px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 14px) 16px calc(var(--tabh) + env(safe-area-inset-bottom) + 26px);}
+
+/* masthead */
+.mast{display:flex;align-items:center;gap:12px;padding:4px 2px 18px;}
+.mast .glyph{width:44px;height:44px;border-radius:14px;flex:0 0 auto;
+  background:linear-gradient(150deg,#54AC77,#3A8A55);display:grid;place-items:center;position:relative;
+  box-shadow:0 6px 16px rgba(58,138,85,.26)}
+.mast .glyph b{color:#fff;font-size:22px;font-weight:800;letter-spacing:-1px}
+.mast .glyph i{position:absolute;top:9px;right:9px;width:7px;height:7px;border-radius:50%;background:#fff}
+.mast .who{flex:1;min-width:0}
+.mast h1{font-size:21px;margin:0;letter-spacing:.2px;font-weight:800;color:var(--ink)}
+.mast .sub{margin:3px 0 0;font-size:11px;letter-spacing:1.4px;color:var(--mute);text-transform:uppercase;display:flex;align-items:center;gap:8px}
+.eye{flex:0 0 auto;width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:19px;line-height:1;cursor:pointer;box-shadow:var(--sh)}
+.eye:active{background:var(--surface2)}
+.live{display:inline-flex;align-items:center;gap:5px;color:var(--navy)}
+.live .dot{width:6px;height:6px;border-radius:50%;background:var(--good);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.live .dot{animation:none}}
+
+/* cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--rC);padding:18px;margin-bottom:13px;box-shadow:var(--sh)}
+.card.dark,.read.dark{background:var(--black);border-color:var(--black);color:#fff}
+.card.dark .eyebrow,.card.dark .k,.read.dark .k{color:rgba(255,255,255,.5)}
+.card.dark .eyebrow .ln{background:rgba(255,255,255,.12)}
+.read.dark .v.amber{color:var(--green)}
+.eyebrow{font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--mute);margin:0 0 13px;display:flex;align-items:center;gap:9px;font-weight:700}
+.eyebrow .ln{height:1px;background:var(--line);flex:1}
+
+/* hero — Maya vibrant green balance card */
+.hero{background:
+    radial-gradient(130% 150% at 88% -20%, rgba(255,255,255,.18), transparent 52%),
+    linear-gradient(158deg,#54AC77 0%, #45A066 48%, #368A52 100%);
+  border:0;position:relative;overflow:hidden;color:#fff;box-shadow:0 12px 28px rgba(54,138,82,.26)}
+.hero .badge{position:absolute;top:16px;right:16px;z-index:2;background:rgba(0,0,0,.22);color:#fff;font-size:12.5px;font-weight:800;padding:7px 12px;border-radius:999px;letter-spacing:.2px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.hero::after{content:"";position:absolute;right:-46px;top:-64px;width:190px;height:190px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.12),transparent 70%);pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
+.hero .lab{font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:rgba(255,255,255,.78);margin:0 0 5px;font-weight:700}
+.hero .wk{font-size:13px;color:rgba(255,255,255,.72);letter-spacing:.4px;margin:0;font-weight:500}
+.hero .date{font-size:30px;font-weight:800;letter-spacing:-.4px;margin:2px 0 12px;color:#fff}
+.hero .countrow{display:flex;align-items:baseline;gap:10px;margin-bottom:15px}
+.hero .count{font-size:48px;line-height:1;font-weight:800;letter-spacing:-1.4px;color:#fff}
+.hero .countlab{font-size:12px;color:rgba(255,255,255,.72);letter-spacing:.4px;font-weight:500}
+.track{height:9px;border-radius:6px;background:rgba(255,255,255,.20);overflow:hidden}
+.fill{height:100%;border-radius:6px;background:linear-gradient(90deg,rgba(255,255,255,.72),#FFFFFF);transition:width .5s ease}
+.pctrow{display:flex;justify-content:space-between;margin-top:8px;font-size:11.5px;color:rgba(255,255,255,.75);letter-spacing:.2px;font-weight:500}
+.pctrow b{color:#fff;font-weight:800}
+.status{margin:13px 0 0;font-size:12.5px;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:11px;padding:10px 12px;line-height:1.45}
+.status.win{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.3)}
+.status.warn{background:rgba(255,255,255,.12);border-color:rgba(255,190,190,.4)}
+.status b{font-weight:800}
+
+/* big readouts */
+.readrow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:13px}
+.read{background:var(--surface);border:1px solid var(--line);border-radius:var(--rM);padding:15px;box-shadow:var(--sh)}
+.read .k{font-size:11px;letter-spacing:.4px;text-transform:uppercase;color:var(--mute);margin:0 0 8px;font-weight:600}
+.read .v{font-size:23px;font-weight:800;letter-spacing:-.5px;line-height:1.05;color:var(--ink)}
+.v.amber{color:var(--ink)} .v.good{color:var(--good)} .v.bad{color:var(--bad)} .v.ice{color:var(--green-ink)}
+
+/* mini grid */
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--rM);overflow:hidden;box-shadow:var(--sh)}
+.mini .cell{background:var(--surface);padding:14px 15px}
+.mini .k{font-size:10.5px;letter-spacing:.4px;text-transform:uppercase;color:var(--mute);margin:0 0 6px;font-weight:600}
+.mini .vv{font-size:16.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink)}
+
+/* rows / inputs */
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .emj{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(75,166,110,.10);text-align:center;font-size:16px;flex:0 0 auto}
+.row .nm{flex:1;min-width:0}
+.row .nm .t{font-size:14.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .nm .s{font-size:11px;color:var(--mute);margin-top:2px}
+.amt{font-size:15px;font-weight:800;text-align:right;color:var(--ink);letter-spacing:-.2px}
+.amt.ice{color:var(--navy)}
+input.f{font-size:15px;font-weight:700;color:var(--ink);background:var(--surface2);border:1px solid var(--line2);border-radius:10px;padding:10px 12px;width:120px;text-align:right;outline:none;font-family:var(--sans)}
+input.f:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(75,166,110,.16)}
+input.f.wide{width:100%;text-align:left}
+input.dt{font-size:13px;color:var(--ink);background:var(--surface2);border:1px solid var(--line2);border-radius:10px;padding:9px 11px;outline:none;width:100%;font-family:var(--sans)}
+input.dt:focus{border-color:var(--green)}
+.del{flex:0 0 auto;width:34px;height:34px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--mute);font-size:17px;line-height:1;cursor:pointer}
+.del:active{background:rgba(194,26,50,.10);border-color:var(--red);color:var(--red)}
+
+/* currency / formula toggle + second-line inputs */
+.cur{flex:0 0 auto;width:34px;height:34px;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--mute);font-size:15px;font-weight:800;line-height:1;cursor:pointer;font-family:var(--sans)}
+.cur.on{background:rgba(75,166,110,.14);border-color:var(--green);color:var(--green-ink)}
+.cur:active{background:rgba(75,166,110,.12)}
+.row.usdrow{flex-wrap:wrap}
+.usdline{flex-basis:100%;display:flex;align-items:center;gap:9px;margin:11px 0 1px;padding-left:46px}
+.usdline .uslab{font-size:12px;font-weight:800;color:var(--good);flex:0 0 auto}
+.usdline input.f{width:110px}
+.usdline input.f.mini{width:66px}
+.usdline .xsign{font-size:15px;font-weight:800;color:var(--mute);flex:0 0 auto}
+.usdline .usmath{font-size:12.5px;color:var(--mute);font-weight:700}
+
+/* engine block */
+.eblock{border:1px solid var(--line);border-radius:var(--rM);padding:14px;margin-bottom:11px;background:var(--surface);box-shadow:var(--sh)}
+.eblock .top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.eblock .top .emj{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(75,166,110,.10);font-size:16px}
+.eblock .top .nm{flex:1;font-weight:700;font-size:14.5px;color:var(--ink)} .eblock .top .out{font-weight:800;color:var(--navy);font-size:16px;letter-spacing:-.2px}
+.grid3{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:10px;letter-spacing:.5px;text-transform:uppercase;color:var(--mute);font-weight:600}
+.fld.full{grid-column:1 / -1}
+.erow{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-top:10px}
+.erow b{color:var(--ink);font-weight:700}
+
+/* total bar */
+.totalbar{display:flex;justify-content:space-between;align-items:center;margin-top:6px;padding-top:14px;border-top:1px solid var(--line2)}
+.totalbar .lab{font-size:11px;letter-spacing:.4px;text-transform:uppercase;color:var(--mute);font-weight:600}
+.totalbar .val{font-size:21px;font-weight:800;letter-spacing:-.4px;color:var(--ink)}
+.totalbar .val.amber{color:var(--ink)} .totalbar .val.good{color:var(--good)} .totalbar .val.ice{color:var(--green-ink)}
+
+/* add button — Maya mint pill */
+.addbtn{width:100%;margin-top:13px;background:var(--green-lt);border:0;color:var(--green-ink);border-radius:16px;padding:14px;font-size:14px;font-weight:800;cursor:pointer;font-family:var(--sans);letter-spacing:.2px}
+.addbtn:active{background:#cfe6d6}
+
+.note{font-size:12px;color:var(--mute);line-height:1.55;margin:10px 2px 0}
+.note b{color:var(--ink)}
+.subhead{font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--navy);margin:16px 2px 9px;font-weight:700}
+.subhead:first-child{margin-top:2px}
+
+.rate-pill{display:flex;align-items:center;gap:10px;background:var(--surface2);border:1px solid var(--line2);border-radius:11px;padding:12px 13px;margin-bottom:2px}
+.rate-pill .k{font-size:12.5px;color:var(--mute);flex:1}
+.rate-pill input{width:96px}
+
+/* bottom tabs — Maya black floating nav */
+.tabs{position:fixed;left:14px;right:14px;bottom:calc(env(safe-area-inset-bottom) + 12px);z-index:30;
+  background:var(--black);border-radius:28px;box-shadow:0 12px 30px rgba(0,0,0,.30)}
+.tabs .inner{max-width:492px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);height:62px;padding:0 6px}
+.tab{background:none;border:0;color:rgba(255,255,255,.5);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;font-family:var(--sans);position:relative;border-radius:20px;margin:7px 3px;transition:color .15s,background .15s}
+.tab .ic{font-size:19px;filter:grayscale(.25) opacity(.8);transition:filter .15s,transform .15s}
+.tab .lb{font-size:9.5px;letter-spacing:.2px;font-weight:700}
+.tab.on{color:var(--green);background:rgba(75,166,110,.18)}
+.tab.on .ic{filter:none;transform:translateY(-1px)}
+.tab.on .lb{color:var(--green);font-weight:800}
+
+.fadein{animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.fadein{animation:none}}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="mast">
+    <div class="glyph"><b>₱</b><i></i></div>
+    <div class="who">
+      <h1>Budget Plan</h1>
+      <p class="sub">Homecoming fund <span class="live"><span class="dot"></span>live</span></p>
+    </div>
+    <button id="eyeBtn" class="eye" title="Hide/show amounts">👁️</button>
+  </div>
+  <div id="view"></div>
+</div>
+
+<nav class="tabs"><div class="inner" id="tabbar">
+  <button class="tab" data-tab="dash"><span class="ic">🏠</span><span class="lb">Dashboard</span></button>
+  <button class="tab" data-tab="pera"><span class="ic">💰</span><span class="lb">Cash</span></button>
+  <button class="tab" data-tab="engine"><span class="ic">⚙️</span><span class="lb">Engine</span></button>
+  <button class="tab" data-tab="gastos"><span class="ic">🧾</span><span class="lb">Expenses</span></button>
+  <button class="tab" data-tab="utang"><span class="ic">🤝</span><span class="lb">Owed</span></button>
+</div></nav>
+
+<script>
+/* ---------- storage (works in Claude via window.storage, standalone via localStorage) ---------- */
+const KEY="ayos.pondo.v1";
+const Store={
+  async load(){
+    try{ if(window.storage&&window.storage.get){const r=await window.storage.get(KEY);return r&&r.value?JSON.parse(r.value):null;} }catch(e){}
+    try{ const v=localStorage.getItem(KEY); return v?JSON.parse(v):null; }catch(e){ return null; }
+  },
+  async save(obj){
+    const s=JSON.stringify(obj);
+    try{ if(window.storage&&window.storage.set){await window.storage.set(KEY,s);return;} }catch(e){}
+    try{ localStorage.setItem(KEY,s); }catch(e){}
+  }
+};
+
+/* ---------- default (seeded from your Excel) ---------- */
+function defaults(){return{
+  exchangeRate:55,
+  income:[
+    {id:"i1",emoji:"💵",name:"Allotment",ratePerDay:232,startDate:"2026-05-31",adj:0},
+    {id:"i2",emoji:"🌴",name:"Leave Pay",ratePerDay:12.7,startDate:"2026-04-19",adj:0},
+  ],
+  accounts:[
+    {id:"a1",emoji:"🏧",name:"ATM",amount:50000},
+    {id:"a2",emoji:"📱",name:"Maya",amount:205735,linked:true},
+    {id:"a3",emoji:"👛",name:"Wallet",amount:2450},
+    {id:"a4",emoji:"💲",name:"Dollar on Board",amount:28875,usd:true,usdAmt:525},
+  ],
+  mayaBreakdown:[
+    {id:"m1",name:"Ga Maya",amount:428186},
+    {id:"m2",name:"My Maya",amount:323055},
+  ],
+  savedBefore:545506,
+  history:[],
+  monthlyIncome:429000,
+  monthlyDeduction:10000,
+  gastos:[
+    {id:"g1",emoji:"🏠",name:"House",amount:360000,calc:true,base:30000,mult:12},
+    {id:"g2",emoji:"💵",name:"Allotment",amount:792000,calc:true,base:66000,mult:12},
+    {id:"g3",emoji:"💒",name:"WED",amount:600000},
+    {id:"g4",emoji:"🔧",name:"House repair",amount:100000},
+    {id:"g5",emoji:"💸",name:"Mera",amount:30000},
+    {id:"g6",emoji:"📋",name:"Registration (Sep)",amount:6000},
+    {id:"g7",emoji:"🏖️",name:"Vacation",amount:50000},
+    {id:"g8",emoji:"🛠️",name:"PMS",amount:20000},
+    {id:"g9",emoji:"💍",name:"Ring",amount:50000},
+    {id:"g10",emoji:"🛡️",name:"GA Insurance (October)",amount:40000},
+    {id:"g11",emoji:"📦",name:"Isabela remittance",amount:48000},
+    {id:"g12",emoji:"🏥",name:"Medical",amount:30000},
+  ],
+  utang:[
+    {id:"u1",name:"Aileen",amount:4000},
+    {id:"u2",name:"Isay",amount:111000},
+    {id:"u3",name:"Dida",amount:200000},
+    {id:"u4",name:"Atet",amount:350000},
+    {id:"u5",name:"Jay",amount:83400},
+  ],
+};}
+
+let state=defaults();
+let activeTab="dash";
+
+/* ---------- helpers ---------- */
+const ARAW=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const BUWAN=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function sod(d){const n=new Date(d);n.setHours(0,0,0,0);return n;}
+function num(v){if(typeof v==="number")return isFinite(v)?v:0;const x=String(v).replace(/[^0-9.\-]/g,"");const n=parseFloat(x);return isNaN(n)?0:n;}
+function peso(n){if(state.masked)return "₱ ••••••";const v=Math.round(num(n));const s=Math.abs(v).toLocaleString("en-US");return (v<0?"-₱":"₱")+s;}
+function usd(n){const v=num(n);const r=Math.round(v*10)/10;return "$"+r.toLocaleString("en-US",{maximumFractionDigits:1});}
+function fmtDate(d){return BUWAN[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear();}
+function daysElapsed(s){if(!s.startDate)return 0;const t=sod(new Date());const st=sod(new Date(s.startDate+"T00:00:00"));return Math.max(0,Math.floor((t-st)/86400000));}
+function daysCounted(s){return Math.max(0,daysElapsed(s)-num(s.adj));}
+function daysDisp(s){const e=daysElapsed(s),a=num(s.adj),c=Math.max(0,e-a);return a>0?(e+" − "+a+" = "+c):String(c);}
+function incUSD(s){return num(s.ratePerDay)*daysCounted(s);}
+function incPHP(s){return incUSD(s)*num(state.exchangeRate);}
+function accountPHP(x){return x.usd?num(x.usdAmt)*num(state.exchangeRate):num(x.amount);}
+function gastosAmt(s){return s.calc?num(s.base)*num(s.mult):num(s.amount);}
+
+function compute(){
+  const totalIncomePHP=state.income.reduce((a,s)=>a+incPHP(s),0);
+  const mayaNet=state.mayaBreakdown.reduce((a,x)=>a+num(x.amount),0)-num(state.savedBefore);
+  const totalAccounts=state.accounts.reduce((a,x)=>a+(x.linked?mayaNet:accountPHP(x)),0);
+  const totalPera=totalIncomePHP+totalAccounts;
+  const totalGastos=state.gastos.reduce((a,x)=>a+gastosAmt(x),0);
+  const remaining=totalPera-totalGastos;
+  const netMonthly=num(state.monthlyIncome)-num(state.monthlyDeduction);
+  let monthsNeeded=0,daysNeeded=0,dateHome=sod(new Date()),mode="go";
+  if(remaining>=0){mode="go";}
+  else if(netMonthly>0){monthsNeeded=Math.abs(remaining)/netMonthly;daysNeeded=monthsNeeded*30;dateHome=new Date(sod(new Date()).getTime()+Math.round(daysNeeded)*86400000);mode="wait";}
+  else {mode="nodata";}
+  const totalUtang=state.utang.reduce((a,x)=>a+num(x.amount),0);
+  const progress=totalGastos>0?Math.min(1,Math.max(0,totalPera/totalGastos)):0;
+  return {totalIncomePHP,totalAccounts,totalPera,totalGastos,remaining,netMonthly,monthsNeeded,daysNeeded,dateHome,totalUtang,progress,mode,mayaNet};
+}
+
+/* ---------- save (debounced) ---------- */
+let saveT=null;
+function save(){clearTimeout(saveT);saveT=setTimeout(()=>{recordToday();Store.save(state);},250);}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+
+/* ---------- daily history (real snapshots) ---------- */
+function dkey(d){const y=d.getFullYear();const m=String(d.getMonth()+1).padStart(2,"0");const day=String(d.getDate()).padStart(2,"0");return y+"-"+m+"-"+day;}
+function addDays(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x;}
+function recordToday(){
+  if(!Array.isArray(state.history)) state.history=[];
+  const tk=dkey(sod(new Date())), v=compute().totalPera;
+  const i=state.history.findIndex(h=>h.d===tk);
+  if(i>=0) state.history[i].v=v; else state.history.push({d:tk,v:v});
+  const cut=dkey(addDays(sod(new Date()),-95));
+  state.history=state.history.filter(h=>h.d>=cut);
+}
+
+/* ---------- views ---------- */
+function viewDash(){
+  const c=compute();
+  let homeLine,daysLine,statusHtml,statusCls;
+  if(c.mode==="go"){homeLine=fmtDate(sod(new Date()));daysLine="0";statusCls="win";statusHtml="🎉 Target reached! Your funds cover the spend plan — you can go home.";}
+  else if(c.mode==="wait"){homeLine=fmtDate(c.dateHome);daysLine=String(Math.round(c.daysNeeded));statusCls="";statusHtml="Based on current funds and <b>"+peso(c.netMonthly)+"</b> net income/month, this is your estimated homecoming date.";}
+  else {homeLine="—";daysLine="—";statusCls="warn";statusHtml="No net monthly income. Add <b>Monthly income</b> in the Engine tab to compute your homecoming date.";}
+  const wk=c.mode==="wait"?ARAW[c.dateHome.getDay()]:(c.mode==="go"?ARAW[new Date().getDay()]:"");
+  return `<div class="fadein">
+    <div class="card hero">
+      <div class="badge" id="d-badge">🔥 ${(c.progress*100).toFixed(0)}% funded</div>
+      <p class="lab">🏠 Homecoming Date</p>
+      <p class="wk" id="d-wk">${wk}</p>
+      <p class="date" id="d-date">${homeLine}</p>
+      <div class="countrow"><span class="count" id="d-days">${daysLine}</span><span class="countlab">days<br>to go</span></div>
+      <div class="track"><div class="fill" id="d-fill" style="width:${(c.progress*100).toFixed(1)}%"></div></div>
+      <div class="pctrow"><span>Funds vs. spend plan</span><b id="d-pct">${(c.progress*100).toFixed(1)}%</b></div>
+      <p class="status ${statusCls}" id="d-status">${statusHtml}</p>
+    </div>
+
+    <div class="readrow">
+      <div class="read"><p class="k">💰 Total Cash</p><div class="v amber" id="d-pera">${peso(c.totalPera)}</div></div>
+      <div class="read"><p class="k">🎯 Remaining</p><div class="v ${c.remaining<0?'bad':'good'}" id="d-rem">${peso(c.remaining)}</div></div>
+    </div>
+
+    <div class="mini">
+      <div class="cell"><p class="k">📋 Total Spend Plan</p><div class="vv" id="d-gastos">${peso(c.totalGastos)}</div></div>
+      <div class="cell"><p class="k">🧾 Owed To Me</p><div class="vv" id="d-utang">${peso(c.totalUtang)}</div></div>
+      <div class="cell"><p class="k">🏦 Saved Before</p><div class="vv" id="d-saved">${peso(state.savedBefore)}</div></div>
+      <div class="cell"><p class="k">💱 Exchange Rate</p><div class="vv" id="d-rate">₱${num(state.exchangeRate)} / $1</div></div>
+    </div>
+
+    <div class="read dark" style="text-align:center">
+      <p class="k">🧮 Grand Total · cash + owed + saved</p>
+      <div class="v amber" id="d-grand" style="font-size:28px">${peso(c.totalPera+c.totalUtang+num(state.savedBefore))}</div>
+    </div>
+  </div>`;
+}
+
+function viewPera(){
+  const c=compute();
+  const auto=state.income.map(s=>`<div class="row">
+      <div class="emj">${s.emoji}</div>
+      <div class="nm"><div class="t">${esc(s.name)}</div><div class="s">${usd(incUSD(s))} → live</div></div>
+      <div class="amt ice" id="pera-inc-${s.id}">${peso(incPHP(s))}</div>
+    </div>`).join("");
+  const acc=state.accounts.map(s=>{
+    if(s.linked) return `<div class="row">
+      <div class="emj">${s.emoji}</div>
+      <div class="nm"><div class="t">${esc(s.name)}</div><div class="s">= Maya net · auto</div></div>
+      <div class="amt ice" id="pera-acc-${s.id}">${peso(c.mayaNet)}</div>
+      <button class="del" data-k="acc-del" data-id="${s.id}">×</button>
+    </div>`;
+    if(s.usd) return `<div class="row usdrow">
+      <div class="emj">${s.emoji}</div>
+      <input class="f wide" data-k="acc-name" data-id="${s.id}" value="${esc(s.name)}" style="flex:1">
+      <div class="amt ice" id="pera-acc-${s.id}">${peso(accountPHP(s))}</div>
+      <button class="cur on" data-k="acc-cur" data-id="${s.id}" title="Dollar account — tap to switch to peso">$</button>
+      <button class="del" data-k="acc-del" data-id="${s.id}">×</button>
+      <div class="usdline">
+        <span class="uslab">US$</span>
+        <input class="f" data-k="acc-usd" data-id="${s.id}" inputmode="decimal" value="${num(s.usdAmt)}">
+        <span class="usmath" id="pera-usdmath-${s.id}">× ₱${num(state.exchangeRate)} = ${peso(accountPHP(s))}</span>
+      </div>
+    </div>`;
+    return `<div class="row">
+      <div class="emj">${s.emoji}</div>
+      <input class="f wide" data-k="acc-name" data-id="${s.id}" value="${esc(s.name)}" style="flex:1">
+      <input class="f" data-k="acc-amt" data-id="${s.id}" inputmode="decimal" value="${num(s.amount)}">
+      <button class="cur" data-k="acc-cur" data-id="${s.id}" title="Peso account — tap to switch to dollar">₱</button>
+      <button class="del" data-k="acc-del" data-id="${s.id}">×</button>
+    </div>`;
+  }).join("");
+  const maya=state.mayaBreakdown.map(s=>`<div class="row">
+      <div class="emj">💳</div>
+      <input class="f wide" data-k="maya-name" data-id="${s.id}" value="${esc(s.name)}" style="flex:1">
+      <input class="f" data-k="maya-amt" data-id="${s.id}" inputmode="decimal" value="${num(s.amount)}">
+      <button class="del" data-k="maya-del" data-id="${s.id}">×</button>
+    </div>`).join("");
+  return `<div class="fadein">
+    <div class="card">
+      <p class="eyebrow">Auto · from Engine <span class="ln"></span></p>
+      ${auto}
+      <div class="totalbar"><span class="lab">Auto income</span><span class="val ice" id="pera-autosub">${peso(c.totalIncomePHP)}</span></div>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Manual accounts <span class="ln"></span></p>
+      ${acc}
+      <button class="addbtn" data-k="acc-add">+ Add account</button>
+      <p class="note">Tip: pindutin ang <b>$ / ₱</b> para i-switch ang account. Sa dollar mode, ilagay lang ang halaga sa <b>US$</b> — auto-multiply sa exchange rate para lumabas ang peso.</p>
+      <div class="totalbar"><span class="lab">💰 Total Cash</span><span class="val amber" id="pera-total">${peso(c.totalPera)}</span></div>
+    </div>
+
+    <div class="card">
+      <p class="eyebrow">Maya accounts · reference only <span class="ln"></span></p>
+      ${maya}
+      <button class="addbtn" data-k="maya-add">+ Add</button>
+      <div class="row" style="border-top:1px solid var(--hair2);border-bottom:0;margin-top:4px;padding-top:13px">
+        <div class="emj">🏦</div>
+        <div class="nm"><div class="t">Saved before</div></div>
+        <input class="f" data-k="savedbefore" inputmode="decimal" value="${num(state.savedBefore)}">
+      </div>
+      <div class="totalbar"><span class="lab">📱 Maya (net)</span><span class="val ice" id="maya-net">${peso(c.mayaNet)}</span></div>
+    </div>
+  </div>`;
+}
+
+function viewEngine(){
+  const c=compute();
+  const blocks=state.income.map(s=>`<div class="eblock">
+      <div class="top"><span class="emj">${s.emoji}</span><span class="nm">${esc(s.name)}</span><span class="out" id="eng-php-${s.id}">${peso(incPHP(s))}</span></div>
+      <input class="f wide" data-k="inc-name" data-id="${s.id}" value="${esc(s.name)}" style="margin-bottom:9px">
+      <div class="grid3">
+        <div class="fld"><label>Rate / day ($)</label><input class="f wide" data-k="inc-rate" data-id="${s.id}" inputmode="decimal" value="${num(s.ratePerDay)}"></div>
+        <div class="fld"><label>Days deducted (−)</label><input class="f wide" data-k="inc-adj" data-id="${s.id}" inputmode="decimal" value="${num(s.adj)}"></div>
+        <div class="fld full"><label>Start date</label><input class="dt" type="date" data-k="inc-date" data-id="${s.id}" value="${s.startDate||''}"></div>
+      </div>
+      <div class="erow"><span>Days elapsed: <b id="eng-days-${s.id}">${daysDisp(s)}</b></span><span>Income: <b id="eng-usd-${s.id}">${usd(incUSD(s))}</b></span></div>
+      <button class="del" data-k="inc-del" data-id="${s.id}" style="width:100%;margin-top:10px;height:34px">Remove</button>
+    </div>`).join("");
+  return `<div class="fadein">
+    <div class="card">
+      <p class="eyebrow">Income Engine · per-day accrual <span class="ln"></span></p>
+      <div class="rate-pill"><span class="k">💱 Exchange rate (₱ per $1)</span><input class="f" data-k="rate" inputmode="decimal" value="${num(state.exchangeRate)}"></div>
+    </div>
+    ${blocks}
+    <button class="addbtn" data-k="inc-add">+ Add income source</button>
+
+    <div class="card" style="margin-top:14px">
+      <p class="eyebrow">Homecoming estimate <span class="ln"></span></p>
+      <div class="row"><div class="nm"><div class="t">Monthly income</div></div><input class="f" data-k="monthlyIncome" inputmode="decimal" value="${num(state.monthlyIncome)}"></div>
+      <div class="row"><div class="nm"><div class="t">Monthly deduction / expenses</div></div><input class="f" data-k="monthlyDeduction" inputmode="decimal" value="${num(state.monthlyDeduction)}"></div>
+      <div class="erow" style="font-size:13px;margin-top:12px"><span>Net income / month</span><b id="eng-net">${peso(c.netMonthly)}</b></div>
+      <div class="erow" style="font-size:13px"><span>Months still needed</span><b id="eng-months">${c.mode==='wait'?c.monthsNeeded.toFixed(2):(c.mode==='go'?'0':'—')}</b></div>
+      <div class="erow" style="font-size:13px"><span>Days still needed</span><b id="eng-daysneeded">${c.mode==='wait'?Math.round(c.daysNeeded):(c.mode==='go'?'0':'—')}</b></div>
+      <div class="totalbar"><span class="lab">🏠 Homecoming date</span><span class="val amber" id="eng-datehome">${c.mode==='wait'?fmtDate(c.dateHome):(c.mode==='go'?fmtDate(sod(new Date())):'—')}</span></div>
+    </div>
+  </div>`;
+}
+
+function viewList(kind){
+  const isG=kind==="gastos";
+  const arr=isG?state.gastos:state.utang;
+  const eyebrow=isG?"Expenses · spend plan":"Owed · receivables";
+  const totLab=isG?"🧮 Total Expenses":"💰 Total Owed";
+  const totId=isG?"g-total":"u-total";
+  const c=compute();
+  const tot=isG?c.totalGastos:c.totalUtang;
+  let rows;
+  if(isG){
+    rows=arr.map(s=>{
+      if(s.calc) return `<div class="row usdrow">
+        <div class="emj">${s.emoji||"•"}</div>
+        <input class="f wide" data-k="gastos-name" data-id="${s.id}" value="${esc(s.name)}" style="flex:1;min-width:0">
+        <button class="cur on" data-k="gastos-calc" data-id="${s.id}" title="Formula on — tap to enter a plain amount">=</button>
+        <button class="del" data-k="gastos-del" data-id="${s.id}">×</button>
+        <div class="usdline">
+          <input class="f" data-k="gastos-base" data-id="${s.id}" inputmode="decimal" value="${num(s.base)}">
+          <span class="xsign">×</span>
+          <input class="f mini" data-k="gastos-mult" data-id="${s.id}" inputmode="decimal" value="${num(s.mult)}">
+          <span class="usmath" id="g-math-${s.id}">= ${peso(gastosAmt(s))}</span>
+        </div>
+      </div>`;
+      return `<div class="row">
+        <div class="emj">${s.emoji||"•"}</div>
+        <input class="f wide" data-k="gastos-name" data-id="${s.id}" value="${esc(s.name)}" style="flex:1;min-width:0">
+        <input class="f" data-k="gastos-amt" data-id="${s.id}" inputmode="decimal" value="${num(s.amount)}" style="width:104px">
+        <button class="cur" data-k="gastos-calc" data-id="${s.id}" title="Tap to use a formula (base × dami)">=</button>
+        <button class="del" data-k="gastos-del" data-id="${s.id}">×</button>
+      </div>`;
+    }).join("");
+  } else {
+    rows=arr.map(s=>`<div class="row">
+      <div class="emj">👤</div>
+      <input class="f wide" data-k="utang-name" data-id="${s.id}" value="${esc(s.name)}" style="flex:1">
+      <input class="f" data-k="utang-amt" data-id="${s.id}" inputmode="decimal" value="${num(s.amount)}">
+      <button class="del" data-k="utang-del" data-id="${s.id}">×</button>
+    </div>`).join("");
+  }
+  const tip=isG?'<p class="note">Tip: pindutin ang <b>=</b> para gawing formula ang gastos (<b>base × dami</b>). Hal. 30,000 × 12 = ₱360,000 — pwede i-edit ang dalawa sa baba.</p>':'';
+  return `<div class="fadein"><div class="card">
+    <p class="eyebrow">${eyebrow} <span class="ln"></span></p>
+    ${rows||'<p class="note">None yet — add below.</p>'}
+    <button class="addbtn" data-k="${kind}-add">+ Add ${isG?'expense':'person'}</button>
+    ${tip}
+    <div class="totalbar"><span class="lab">${totLab}</span><span class="val ${isG?'amber':'good'}" id="${totId}">${peso(tot)}</span></div>
+  </div>
+  </div>`;
+}
+
+/* ---------- live output refresh (no rebuild = focus stays) ---------- */
+function setTxt(id,val){const el=document.getElementById(id);if(el)el.textContent=val;}
+function updateOutputs(){
+  const c=compute();
+  // dashboard
+  setTxt("d-pera",peso(c.totalPera));
+  const rem=document.getElementById("d-rem"); if(rem){rem.textContent=peso(c.remaining);rem.className="v "+(c.remaining<0?"bad":"good");}
+  setTxt("d-gastos",peso(c.totalGastos)); setTxt("d-utang",peso(c.totalUtang));
+  setTxt("d-saved",peso(state.savedBefore)); setTxt("d-rate","₱"+num(state.exchangeRate)+" / $1");
+  setTxt("d-grand",peso(c.totalPera+c.totalUtang+num(state.savedBefore)));
+  const fill=document.getElementById("d-fill"); if(fill)fill.style.width=(c.progress*100).toFixed(1)+"%";
+  setTxt("d-pct",(c.progress*100).toFixed(1)+"%");
+  setTxt("d-badge","🔥 "+(c.progress*100).toFixed(0)+"% funded");
+  setTxt("d-days",c.mode==="wait"?String(Math.round(c.daysNeeded)):(c.mode==="go"?"0":"—"));
+  const dd=document.getElementById("d-date"),dw=document.getElementById("d-wk");
+  if(dd){dd.textContent=c.mode==="wait"?fmtDate(c.dateHome):(c.mode==="go"?fmtDate(sod(new Date())):"—");}
+  if(dw){dw.textContent=c.mode==="wait"?ARAW[c.dateHome.getDay()]:(c.mode==="go"?ARAW[new Date().getDay()]:"");}
+  // pera
+  state.income.forEach(s=>{setTxt("pera-inc-"+s.id,peso(incPHP(s)));});
+  setTxt("pera-autosub",peso(c.totalIncomePHP)); setTxt("pera-total",peso(c.totalPera)); setTxt("maya-net",peso(c.mayaNet));
+  state.accounts.forEach(s=>{
+    if(s.linked)setTxt("pera-acc-"+s.id,peso(c.mayaNet));
+    else if(s.usd){setTxt("pera-acc-"+s.id,peso(accountPHP(s)));setTxt("pera-usdmath-"+s.id,"× ₱"+num(state.exchangeRate)+" = "+peso(accountPHP(s)));}
+  });
+  // engine
+  state.income.forEach(s=>{setTxt("eng-php-"+s.id,peso(incPHP(s)));setTxt("eng-days-"+s.id,daysDisp(s));setTxt("eng-usd-"+s.id,usd(incUSD(s)));});
+  setTxt("eng-net",peso(c.netMonthly));
+  setTxt("eng-months",c.mode==="wait"?c.monthsNeeded.toFixed(2):(c.mode==="go"?"0":"—"));
+  setTxt("eng-daysneeded",c.mode==="wait"?Math.round(c.daysNeeded):(c.mode==="go"?"0":"—"));
+  setTxt("eng-datehome",c.mode==="wait"?fmtDate(c.dateHome):(c.mode==="go"?fmtDate(sod(new Date())):"—"));
+  // lists
+  setTxt("g-total",peso(c.totalGastos)); setTxt("u-total",peso(c.totalUtang));
+  state.gastos.forEach(s=>{if(s.calc){setTxt("g-amt-"+s.id,peso(gastosAmt(s)));setTxt("g-math-"+s.id,"= "+peso(gastosAmt(s)));}});
+}
+
+/* ---------- input wiring ---------- */
+function findById(arr,id){return arr.find(x=>x.id===id);}
+function onInput(e){
+  const t=e.target; const k=t.getAttribute("data-k"); if(!k)return;
+  const id=t.getAttribute("data-id"); const v=t.value;
+  switch(k){
+    case "rate": state.exchangeRate=num(v); break;
+    case "savedbefore": state.savedBefore=num(v); break;
+    case "monthlyIncome": state.monthlyIncome=num(v); break;
+    case "monthlyDeduction": state.monthlyDeduction=num(v); break;
+    case "acc-name": findById(state.accounts,id).name=v; break;
+    case "acc-amt": findById(state.accounts,id).amount=num(v); break;
+    case "acc-usd": findById(state.accounts,id).usdAmt=num(v); break;
+    case "maya-name": findById(state.mayaBreakdown,id).name=v; break;
+    case "maya-amt": findById(state.mayaBreakdown,id).amount=num(v); break;
+    case "inc-name": findById(state.income,id).name=v; break;
+    case "inc-rate": findById(state.income,id).ratePerDay=num(v); break;
+    case "inc-adj": findById(state.income,id).adj=num(v); break;
+    case "inc-date": findById(state.income,id).startDate=v; break;
+    case "gastos-name": findById(state.gastos,id).name=v; break;
+    case "gastos-amt": findById(state.gastos,id).amount=num(v); break;
+    case "gastos-base": findById(state.gastos,id).base=num(v); break;
+    case "gastos-mult": findById(state.gastos,id).mult=num(v); break;
+    case "utang-name": findById(state.utang,id).name=v; break;
+    case "utang-amt": findById(state.utang,id).amount=num(v); break;
+    default: return;
+  }
+  // update engine block name header live without rebuild
+  if(k==="inc-name"){const h=t.closest(".eblock");if(h){const nm=h.querySelector(".top .nm");if(nm)nm.textContent=v;}}
+  save(); updateOutputs();
+}
+function onClick(e){
+  const b=e.target.closest("button[data-k]"); if(!b)return;
+  const k=b.getAttribute("data-k"); const id=b.getAttribute("data-id");
+  const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,5);
+  let rebuild=true;
+  switch(k){
+    case "acc-add": state.accounts.push({id:uid(),emoji:"💳",name:"New account",amount:0}); break;
+    case "acc-del": state.accounts=state.accounts.filter(x=>x.id!==id); break;
+    case "acc-cur": {const a=findById(state.accounts,id); if(a){ if(a.usd){ a.amount=Math.round(num(a.usdAmt)*num(state.exchangeRate)); a.usd=false; delete a.usdAmt; } else { const r=num(state.exchangeRate)||0; a.usd=true; a.usdAmt=r>0?Math.round((num(a.amount)/r)*100)/100:0; } } break;}
+    case "maya-add": state.mayaBreakdown.push({id:uid(),name:"New Maya",amount:0}); break;
+    case "maya-del": state.mayaBreakdown=state.mayaBreakdown.filter(x=>x.id!==id); break;
+    case "inc-add": state.income.push({id:uid(),emoji:"💵",name:"New income",ratePerDay:0,startDate:"",adj:0}); break;
+    case "inc-del": state.income=state.income.filter(x=>x.id!==id); break;
+    case "gastos-add": state.gastos.push({id:uid(),emoji:"•",name:"New expense",amount:0}); break;
+    case "gastos-del": state.gastos=state.gastos.filter(x=>x.id!==id); break;
+    case "gastos-calc": {const g=findById(state.gastos,id); if(g){ if(g.calc){ g.amount=Math.round(num(g.base)*num(g.mult)); g.calc=false; } else { g.calc=true; if(!num(g.base)&&!num(g.mult)){ g.base=num(g.amount); g.mult=1; } } } break;}
+    case "utang-add": state.utang.push({id:uid(),name:"New person",amount:0}); break;
+    case "utang-del": state.utang=state.utang.filter(x=>x.id!==id); break;
+    default: rebuild=false;
+  }
+  if(rebuild){save();render();}
+}
+
+/* ---------- render ---------- */
+function render(){
+  const v=document.getElementById("view");
+  if(activeTab==="dash")v.innerHTML=viewDash();
+  else if(activeTab==="pera")v.innerHTML=viewPera();
+  else if(activeTab==="engine")v.innerHTML=viewEngine();
+  else if(activeTab==="gastos")v.innerHTML=viewList("gastos");
+  else if(activeTab==="utang")v.innerHTML=viewList("utang");
+  document.querySelectorAll("#tabbar .tab").forEach(t=>t.classList.toggle("on",t.getAttribute("data-tab")===activeTab));
+  v.querySelectorAll("input").forEach(inp=>{inp.addEventListener("input",onInput);inp.addEventListener("change",onInput);});
+}
+
+document.getElementById("tabbar").addEventListener("click",e=>{
+  const t=e.target.closest(".tab"); if(!t)return; activeTab=t.getAttribute("data-tab"); render();
+});
+document.getElementById("view").addEventListener("click",onClick);
+document.getElementById("eyeBtn").addEventListener("click",()=>{
+  state.masked=!state.masked;
+  document.getElementById("eyeBtn").textContent=state.masked?"🙈":"👁️";
+  Store.save(state); render();
+});
+
+/* ---------- migration (one-time, para ligtas ang lumang save) ---------- */
+function migrate(){
+  // v2: lumang "Adj / flat ($)" income (rate 0, walang petsa, may adj) → ilipat sa manual account
+  if(!state._v){
+    const flat=[];
+    state.income=state.income.filter(s=>{
+      if(num(s.ratePerDay)===0 && !s.startDate && num(s.adj)!==0){flat.push(s);return false;}
+      return true;
+    });
+    flat.forEach(s=>{
+      state.accounts.push({
+        id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),
+        emoji:s.emoji||"💲",
+        name:s.name||"Dollar on Board",
+        amount:Math.round(num(s.adj)*num(state.exchangeRate))
+      });
+    });
+  }
+  // v3: i-link ang "Maya" manual account sa live Maya net
+  if(!state._v || state._v < 3){
+    const m=state.accounts.find(a=>/maya/i.test(String(a.name)));
+    if(m) m.linked=true;
+  }
+  // v4: dollar account → USD mode; House/Allotment → base × dami formula
+  if(!state._v || state._v < 4){
+    const r=num(state.exchangeRate)||55;
+    state.accounts.forEach(a=>{
+      if(a.usd===undefined && !a.linked && /dollar/i.test(String(a.name||""))){
+        a.usd=true; a.usdAmt=Math.round((num(a.amount)/r)*100)/100;
+      }
+    });
+    state.gastos.forEach(g=>{
+      if(g.calc===undefined && (/house|bahay/i.test(String(g.name||"")) || /allot/i.test(String(g.name||"")))){
+        g.calc=true; g.mult=12; g.base=Math.round(num(g.amount)/12);
+      }
+    });
+  }
+  state._v=4;
+}
+
+/* ---------- boot ---------- */
+(async()=>{
+  const saved=await Store.load();
+  if(saved&&typeof saved==="object"){state=Object.assign(defaults(),saved);}
+  migrate();
+  recordToday();
+  Store.save(state);
+  render();
+  document.getElementById("eyeBtn").textContent=state.masked?"🙈":"👁️";
+})();
+</script>
+</body>
+</html>
